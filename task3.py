@@ -12,7 +12,13 @@ def analyze_methods(data):
                 "iteration_cou": 0
             }
 
+        if error>report[method]["max_error"]:
+            report[method]["max_error"] = error
 
+
+        report[method]["tot_time_ms"] += time_ms
+        report[method]["iteration_cou"] += 1
+    return report
 
 
 
@@ -34,5 +40,4 @@ experiments_data = [
 "time_ms": 2.1}
 ]
 final_report = analyze_methods(experiments_data)
-import json
-print(json.dumps(final_report, indent=2))
+print(final_report)
