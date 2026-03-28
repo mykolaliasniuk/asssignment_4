@@ -40,4 +40,5 @@ experiments_data = [
 "time_ms": 2.1}
 ]
 final_report = analyze_methods(experiments_data)
-print(final_report)
+import json
+print(json.dumps(final_report, indent=2))
