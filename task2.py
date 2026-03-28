@@ -19,7 +19,7 @@ def get_successful_students(students_list, passing_score=60):
 
         if seccessful_students:
             avg = sum/count
-            seccessful[name] = avg
+            seccessful[name] = round(avg, 1)
     return seccessful
 
 students_math_results = [
